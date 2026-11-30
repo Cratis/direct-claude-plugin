@@ -12,7 +12,7 @@
       "name": "cratis-direct",
       "source": "./",
       "description": "Work with Cratis Direct from Claude: read your product work, file issues, ask questions and steer governed work, signed in as you.",
-      "version": "1.0.6",
+      "version": "1.0.8",
       "homepage": "https://docs.cratis.direct/mcp/connecting/",
       "license": "MIT"
     }

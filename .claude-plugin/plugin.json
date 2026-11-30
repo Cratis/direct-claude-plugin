@@ -1,7 +1,7 @@
 {
   "name": "cratis-direct",
   "description": "Work with Cratis Direct from Claude: read your product work, file issues, ask questions and steer governed work, signed in as you.",
-  "version": "1.0.6",
+  "version": "1.0.8",
   "author": {
     "name": "Cratis",
     "url": "https://cratis.direct"
