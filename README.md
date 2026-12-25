@@ -89,7 +89,7 @@ connector again and add it.
 ## What this sends, and where
 
 Claude sends your requests to Cratis Direct at `https://app.cratis.direct/mcp` over HTTPS, signed in with your own
-sign-in through [Cratis Identity](https://identity.cratis.direct). Nothing is sent anywhere else. This plugin contains
+sign-in through [Cratis Identity](https://app.cratis.direct). Nothing is sent anywhere else. This plugin contains
 no secret: there is no token, key or password in it, and `.mcp.json` names only the server address.
 
 ## What is in this repository
